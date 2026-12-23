@@ -33,6 +33,7 @@ neglected.
 <img width="831" height="306" alt="image" src="https://github.com/user-attachments/assets/7b0e7f99-9d14-4329-bcc2-21d0ce9d5f5b" />
 
 # OUTPUT:
+<img width="685" height="441" alt="image" src="https://github.com/user-attachments/assets/6399d421-72b6-44d6-8e6a-85ce09ce6093" />
 # RESULT: 
 Thus short circuit analysis by line to ground fault is performed in etap software and the output is verified
 
